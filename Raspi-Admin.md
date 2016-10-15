@@ -2,6 +2,6 @@
 
 Raspberry Pi Name: **NebJagan**  
 Login Name: **Pi**  
-Password:  
+Password: **keshav**  
 
 IP address will be fixed at a later.
