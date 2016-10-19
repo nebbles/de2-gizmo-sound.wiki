@@ -11,9 +11,9 @@ Log in (to weaved/remot3.it) with these details:
 Username/email: **bsg115@ic.ac.uk**  
 Password: **nebjagan**
 
-From the 'Devices' section of the homepage, find the *external ip address**.
+From the 'Devices' section of the homepage, find the **external ip address**.
 
 Go to your personal computer and use terminal (or putty) to connect using the following command:  
-'''\bash
+'''shell
 ssh pi@external_ip
 '''
