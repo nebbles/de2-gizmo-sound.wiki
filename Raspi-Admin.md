@@ -15,5 +15,5 @@ From the 'Devices' section of the homepage, find the **external ip address**.
 
 Go to your personal computer and use terminal (or putty) to connect using the following command:  
 ```shell
-ssh pi@external_ip
+$ ssh pi@external_ip
 ```
