@@ -1,4 +1,4 @@
-Set up process for bench power supply
+# Set up process for bench power supply
 
 1. Power off
 2. Plug in cables
