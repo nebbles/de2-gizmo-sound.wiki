@@ -22,6 +22,22 @@ sudo apt-get -y install screen # Installing screen
 
 sudo apt-get install python-smbus # Install for Adafruit Motor Hat
 ```
+To run all the above in one step, copy and paste the code below straight into the terminal:
+```bash
+sudo apt-get update &&
+sudo apt-get -y install libffi-dev &&
+sudo apt-get -y install libssl-dev &&
+sudo apt-get -y install build-essential python-dev python-openssl &&
+sudo apt-get -y install python-setuptools &&
+sudo apt-get -y remove --purge python-pip &&
+sudo apt-get -y install python-pip &&
+sudo pip install --upgrade pip &&
+sudo apt-get -y install vim &&
+sudo apt-get -y install weavedconnectd &&
+sudo weavedinstaller &&
+sudo apt-get -y install screen &&
+sudo apt-get install python-smbus 
+```
 
 #### To complete a full upgrade run the following commands (screen is optional but is recommended!)
 
