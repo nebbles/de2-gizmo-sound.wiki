@@ -1,5 +1,16 @@
 ## Install packages for Raspi
 
+#### To complete a full upgrade run the following commands (screen is optional but is recommended!)
+Starting a Screen:
+```bash
+$ sudo screen -S session1
+```
+Once in the Screen session:
+```bash
+$ sudo apt-get -y update && sudo apt-get -y upgrade
+```
+You can then press "Ctrl + A", then press "d" to detach from screen.
+
 #### Updating operative system
 ```bash
 sudo apt-get update
