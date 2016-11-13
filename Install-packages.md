@@ -36,7 +36,7 @@ sudo apt-get -y install vim &&
 sudo apt-get -y install weavedconnectd &&
 sudo apt-get -y install screen &&
 sudo apt-get -y install python-smbus &&
-sudo weavedinstaller &&
+sudo weavedinstaller
 ```
 
 #### To complete a full upgrade run the following commands (screen is optional but is recommended!)
