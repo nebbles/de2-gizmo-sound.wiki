@@ -1,7 +1,7 @@
 # RaspberryPi Admin Information
 
 Raspberry Pi Name: **NebJagan**  
-Login Name: **Pi**  
+Login Name: **pi**  
 Password: **keshav**  
 
 To connect by ssh, power up the pi in a network environment it has been before.  
